@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/CrealityOfficial/CrealityPrint",
+  "commit": "24b9395c131a9849724c5bf098cba140a207e877",
+  "downloaded": "2026-09-11",
+  "printers": [
+    "Creality K1 0.4 nozzle",
+    "Creality K1 Max 0.4 nozzle",
+    "Creality K1 Max 2025_CFS-C 0.4 nozzle",
+    "Creality K1 Max_CFS-C 0.4 nozzle",
+    "Creality K1 SE 0.4 nozzle",
+    "Creality K1 SE_CFS-C 0.4 nozzle",
+    "Creality K1C 0.4 nozzle",
+    "Creality K1C 2025_CFS-C 0.4 nozzle",
+    "Creality K1C_CFS-C 0.4 nozzle",
+    "Creality K1_CFS-C 0.4 nozzle",
+    "Creality K2 0.4 nozzle",
+    "Creality K2 Plus 0.4 nozzle",
+    "Creality K2 Pro 0.4 nozzle",
+    "Creality K2 SE 0.4 nozzle"
+  ],
+  "files": 222
+}

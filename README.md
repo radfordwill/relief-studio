@@ -1,28 +1,39 @@
-# Relief Studio
+# Relief Studio Community
 
-Relief Studio is a Windows desktop app that turns images into printable reliefs, automatically assigns color stages, and provides controls to edit colors, heights, borders and print settings.
+Relief Studio is a Windows desktop application that turns images into printable reliefs, with editable colors, layer heights, borders, sculpted shading and STL/3MF/PNG exports.
 
-This repository tracks features, bugs, release notes and validation. The owner has also authorized the customer Windows installer below as a GitHub Release asset. Application source, build scripts, standalone artwork/catalog data, owner tools, signing keys and private records are not published here.
+**Relief Studio is now open source under GNU GPLv3.** Community version **2.27.0-alpha.1** includes implemented editing and printer export features without purchases, activation, license files, device binding or seat limits.
 
-## Download the alpha
+## Download and source
 
-[Download Relief Studio Live 2.26.0-alpha.7 for Windows 11](https://github.com/radfordwill/relief-studio/releases/download/v2.26.0-alpha.7/ReliefStudio-2.26.0-alpha.7-Windows11-Setup.exe)
+- [Community alpha release and testing notes](https://github.com/radfordwill/relief-studio/releases/tag/v2.27.0-alpha.1)
+- [Windows 11 x64 installer](https://github.com/radfordwill/relief-studio/releases/download/v2.27.0-alpha.1/ReliefStudio-2.27.0-alpha.1-Windows11-Setup.exe)
+- [Application source](app/README.md) and [build instructions](app/BUILDING.md)
+- [GPLv3 license](LICENSE), [dependency notices](app/THIRD_PARTY_NOTICES.md) and [contribution guidance](CONTRIBUTING.md)
 
-[Release notes and tester guidance](https://github.com/radfordwill/relief-studio/releases/tag/v2.26.0-alpha.7). This is an alpha prerelease; the app and installer are digitally signed and timestamped with verified publisher **Will Radford**. Windows SmartScreen may still show warnings while download reputation develops. Free features work without a license; optional paid features require activation.
+The community installer is **unsigned**. It uses the existing Live installation path and upgrade identifiers. Back up projects, preferences and your personal filament library before testing an upgrade. Legacy activation files are ignored and left untouched.
+
+Validation: **100 automated tests passed**, the packaged startup smoke test passed, and the installer compiled successfully. Clean-account installation/upgrade, file associations and physical-print validation remain pending. Confirm layer heights, geometry and loaded materials in your slicer.
+
+The community catalog contains five illustrative generic C/M/Y/W/K swatches with unknown TD. Imported catalogs and personal filament records are excluded from public source; project-embedded records and personal libraries remain compatible. Color matching currently compares digital swatches, not calibrated printed colors.
+
+## Development
+
+Source lives in `app/`; the original tracker history and issues remain intact. Only a reviewed source snapshot has been added. Private development history, owner tools, signing keys, customer/payment records and personal artwork are excluded.
 
 - [Feature status](FEATURES.md)
 - [Release notes](CHANGELOG.md)
 - [Roadmap and validation](ROADMAP.md)
-- [Tracking and publication rules](TRACKING.md)
+- [Publication rules](TRACKING.md)
+- [Agent guidance](AGENTS.md)
 - [Issues](https://github.com/radfordwill/relief-studio/issues)
 
-Published release: **Relief Studio Live 2.26.0-alpha.7**. Local alpha.8 is under review and is not published. Preparing a small alpha tester group before sales promotion; see [release readiness #42](https://github.com/radfordwill/relief-studio/issues/42). Transmission-distance work remains a separate local development line, **2.16.0-dev.2**.
+Measured TD, layer thickness, filament color, stack order and uncertainty remain a separate optical calibration track. Preserve connected watertight geometry and meaningful scene details as relief and later full-3D work develops.
 
 ## Community
 
-[Join the Relief Studio Live Discord community](https://discord.gg/uvMgXWRnfJ) to share prints, get help, discuss filaments, and give alpha-testing feedback.
-
-For tracked bug reports and feature requests, use [GitHub Issues](https://github.com/radfordwill/relief-studio/issues).
+[Join the Relief Studio Discord community](https://discord.gg/uvMgXWRnfJ) for prints, filament discussion and testing feedback. Report reproducible bugs and feature requests in GitHub Issues.
 
 Credit: Will Radford. Inspired by Whitney Collins.
-Open-source dependency acknowledgments and licenses remain included with the app.
+
+Application code: GPL-3.0-only. Dependencies and separate AGPLv3 printer profile resources retain their own licenses. Earlier Live installers retain their historical behavior and release notes.

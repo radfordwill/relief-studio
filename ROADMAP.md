@@ -2,6 +2,10 @@
 
 Priorities are planning notes, not promised release dates.
 
+## Community release
+
+The application is GPLv3 with activation removed in 2.27.0-alpha.1. Keep measured TD, thickness, filament color, stack order and prediction accuracy as a distinct development track.
+
 ## Validate delivered work
 
 - Compare fine-detail and textured relief prints against the original artwork, checking sharp edges, thin lines and useful height variation.

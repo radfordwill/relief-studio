@@ -1,0 +1,60 @@
+{
+  "filaments": [
+    {
+      "color": "#00FFFF",
+      "product": "Illustrative swatch",
+      "catalog_id": "community-example-cyan",
+      "td": null,
+      "name": "Cyan",
+      "brand": "Generic example",
+      "material": "PLA",
+      "source": "Illustrative digital swatch only; not a manufacturer or printed measurement",
+      "personal": false
+    },
+    {
+      "color": "#FF00FF",
+      "product": "Illustrative swatch",
+      "catalog_id": "community-example-magenta",
+      "td": null,
+      "name": "Magenta",
+      "brand": "Generic example",
+      "material": "PLA",
+      "source": "Illustrative digital swatch only; not a manufacturer or printed measurement",
+      "personal": false
+    },
+    {
+      "color": "#FFFF00",
+      "product": "Illustrative swatch",
+      "catalog_id": "community-example-yellow",
+      "td": null,
+      "name": "Yellow",
+      "brand": "Generic example",
+      "material": "PLA",
+      "source": "Illustrative digital swatch only; not a manufacturer or printed measurement",
+      "personal": false
+    },
+    {
+      "color": "#FFFFFF",
+      "product": "Illustrative swatch",
+      "catalog_id": "community-example-white",
+      "td": null,
+      "name": "White",
+      "brand": "Generic example",
+      "material": "PLA",
+      "source": "Illustrative digital swatch only; not a manufacturer or printed measurement",
+      "personal": false
+    },
+    {
+      "color": "#000000",
+      "product": "Illustrative swatch",
+      "catalog_id": "community-example-black",
+      "td": null,
+      "name": "Black",
+      "brand": "Generic example",
+      "material": "PLA",
+      "source": "Illustrative digital swatch only; not a manufacturer or printed measurement",
+      "personal": false
+    }
+  ],
+  "version": 1
+}

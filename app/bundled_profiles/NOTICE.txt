@@ -1,0 +1,7 @@
+Creality Print profile data, unmodified JSON files from CrealityOfficial/CrealityPrint.
+Source revision: 24b9395c131a9849724c5bf098cba140a207e877
+Source: https://github.com/CrealityOfficial/CrealityPrint/tree/24b9395c131a9849724c5bf098cba140a207e877/resources/profiles/Creality
+Upstream license: GNU Affero General Public License v3; see LICENSE.txt.
+The JSON files are their editable source form. No Creality slicer executable is included.
+Selection: 0.4 mm K1 CFS-C / K2 CFS profiles, compatible PLA presets and inherited dependencies.
+Not endorsed by Creality. Verify your exact printer and CFS hardware before slicing.

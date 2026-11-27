@@ -1,6 +1,19 @@
 # Feature status
 
-Implemented means available in a local build. Physical-print and clean-machine validation are tracked separately.
+## 2.27.0-alpha.1 — GPLv3 community edition
+
+Published November 27, 2026. Application source is available in [app/](app/README.md) under GPL-3.0-only.
+
+- Removed paid feature checks and online/offline activation from startup, editing and exports.
+- Included sculpted relief, stage editing, painting, connected areas, native CFS/Flash Studio exports and the existing experimental compact workflow without activation.
+- Preserved project/personal-library formats and upgrade identifiers; old activation files are ignored.
+- Public source includes generic swatches with unknown TD. Imported catalogs, credentials, owner tools and private history are excluded.
+- 100 automated tests and packaged startup verification passed; installer compiled successfully.
+- The Windows installer is unsigned. Clean-account installation/upgrade and physical-print validation remain pending.
+
+[Release and downloads](https://github.com/radfordwill/relief-studio/releases/tag/v2.27.0-alpha.1). Historical notes below describe earlier versions and their publication status at the time.
+
+Implemented means available in the community source and current build. Physical-print and clean-machine validation are tracked separately.
 
 | Feature | Status | Evidence / limits |
 |---|---|---|
@@ -18,7 +31,7 @@ Implemented means available in a local build. Physical-print and clean-machine v
 | Windows installer and .relief association | Implemented | Clean-machine install/upgrade/uninstall validation pending |
 | Fine 0.25 mm default detail and surface detail inside color bands | Implemented, 2.17 | Mesh checks passed; comparison prints pending |
 | Compact relief | Experimental, 2.17 | Requires compatible repeats of the first filament color; separate aligned STL parts export, manual slicer material assignment |
-| Filament library with 960 supplied profiles | Implemented in main 2.21 | 41 brands; supplied values not independently verified |
+| Personal filament library | Implemented | Community catalog has five illustrative swatches with unknown TD; import measured personal data |
 | Transmission-distance preview | Experimental local TD development | Uncalibrated approximation; no print-color guarantee |
 
 STL itself does not store filament assignments. The regular native CFS 3MF export carries them. The experimental compact workflow exports aligned material parts with a color manifest instead.

@@ -1,24 +1,18 @@
 # Tracking and publication rules
 
-This is a public development tracker with the specific installer-release exception below. Keep all app development local regardless of repository visibility.
+## GPLv3 community transition — November 27, 2026
 
-## Authorized installer release — 2026-10-18
+Will Radford authorized making Relief Studio open source, removing paid activation, selected GPLv3, and expressly approved publication of community **2.27.0-alpha.1**, its reviewed source and installer.
 
-The owner explicitly authorized the customer installer ReliefStudio-2.26.0-alpha.6-Windows11-Setup.exe as an asset of prerelease v2.26.0-alpha.6. This is an exception only for that customer installer and its customer-facing release notes. It does not authorize uploading the owner issuer, signing keys, license records, website configuration, app source or other archives. The release tag points to this tracking repository, not app history.
+Application source and build instructions are now maintained in `app/`. GPL-3.0-only applies to application code; dependency/resource notices remain in effect, including separate AGPLv3 printer profiles. Existing tracker issues and historical releases are preserved.
 
-[Published alpha prerelease](https://github.com/radfordwill/relief-studio/releases/tag/v2.26.0-alpha.6).
+Publish only reviewed community source and approved release assets. Never upload historic private app checkouts, signing credentials, issuer/portal applications, customer/license/payment records, private libraries or personal artwork. Keep legacy app checkout push URLs disabled; do not push private history. Use synthetic fixtures and generic example catalog data.
 
-Allowed repository content: the named tracking Markdown documents, issue reports, text-only issue templates and this repository's restrictive .gitignore.
+Each new binary release requires the user's express approval for that version. The approval for 2.27.0-alpha.1 is already recorded; do not ask for it again. Prepare and test future releases before requesting any needed approval.
 
-Except for the explicitly authorized installer asset above, do not upload app source, build scripts, artwork, filament catalogs, executables, installers, source archives, development builds, test images or project files. Do not attach these to issues, releases or actions. Text reproduction steps and results are sufficient; keep test assets local.
+Record actual automated, packaged, installation and physical-print results separately. Do not turn an unmeasured TD or color prediction into a claimed measurement. Keep measured optical calibration distinct from geometry development.
 
-Keep this tracking checkout separate from every app checkout. Never push app branches or history into this repository. The app checkout's disabled push URL must remain disabled.
-
-Before each update, review the exact filenames and document contents. The ignore rules prevent ordinary accidental additions but do not block forced adds; review remains required.
-
-Use Issues for actionable bugs, features and validation tasks. Record app version, reproduction steps, expected/actual behavior and validation status. Close implementation work when delivered; leave outstanding physical-print or installation validation open separately.
-
-Update feature status and release notes during development sessions. Synchronization is not a background service. Describe Relief Studio independently; preserve required open-source credits and license notices.
+The former documentation-only publication boundary is superseded for the reviewed community source and this approved release. Historical release notes remain historical records.
 
 ## Previous issue recovery — 2026-09-17
 

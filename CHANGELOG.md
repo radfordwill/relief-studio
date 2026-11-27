@@ -1,6 +1,19 @@
 # Release notes
 
-These notes describe local app builds. No binaries or source archives are published here.
+## 2.27.0-alpha.1 — GPLv3 community edition
+
+Published November 27, 2026. Application source is available in [app/](app/README.md) under GPL-3.0-only.
+
+- Removed paid feature checks and online/offline activation from startup, editing and exports.
+- Included sculpted relief, stage editing, painting, connected areas, native CFS/Flash Studio exports and the existing experimental compact workflow without activation.
+- Preserved project/personal-library formats and upgrade identifiers; old activation files are ignored.
+- Public source includes generic swatches with unknown TD. Imported catalogs, credentials, owner tools and private history are excluded.
+- 100 automated tests and packaged startup verification passed; installer compiled successfully.
+- The Windows installer is unsigned. Clean-account installation/upgrade and physical-print validation remain pending.
+
+[Release and downloads](https://github.com/radfordwill/relief-studio/releases/tag/v2.27.0-alpha.1). Historical notes below describe earlier versions and their publication status at the time.
+
+Current community releases include public source and approved installer assets; older notes retain their historical context.
 
 ## 2.26.0-alpha.6 — alpha tester preparation
 
